@@ -1,0 +1,2 @@
+# kervan
+Kervan – privacy policy
